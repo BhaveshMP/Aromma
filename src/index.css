@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@300;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+
+  body {
+    @apply font-sans text-charcoal-700 bg-cream-50 antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif font-medium text-charcoal-700;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-display;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-heading;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl lg:text-subheading;
+  }
+
+  p {
+    @apply leading-relaxed;
+  }
+
+  ::selection {
+    @apply bg-saffron-200 text-charcoal-800;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-6 md:px-12 lg:px-20 py-16 md:py-24 lg:py-32;
+  }
+
+  .container-narrow {
+    @apply max-w-5xl mx-auto;
+  }
+
+  .container-wide {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-cinnamon-500 via-cardamom-500 to-saffron-600 bg-clip-text text-transparent;
+  }
+
+  .spice-card {
+    @apply bg-white rounded-2xl p-6 shadow-soft hover:shadow-warm transition-shadow duration-300;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3 bg-cinnamon-500 text-cream-50 font-sans font-medium rounded-full transition-all duration-300 hover:bg-cinnamon-600 hover:shadow-warm focus:outline-none focus:ring-2 focus:ring-cinnamon-400 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-3 bg-transparent text-cinnamon-500 font-sans font-medium border-2 border-cinnamon-500 rounded-full transition-all duration-300 hover:bg-cinnamon-500 hover:text-cream-50 focus:outline-none focus:ring-2 focus:ring-cinnamon-400 focus:ring-offset-2;
+  }
+
+  .divider {
+    @apply w-24 h-1 bg-gradient-to-r from-saffron-400 to-cardamom-500 rounded-full mx-auto my-8;
+  }
+
+  .label-tag {
+    @apply inline-block px-3 py-1 text-xs font-sans font-medium uppercase tracking-wider bg-saffron-100 text-cinnamon-600 rounded-full;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-delay-100 {
+    animation-delay: 100ms;
+  }
+
+  .animate-delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .animate-delay-300 {
+    animation-delay: 300ms;
+  }
+
+  .animate-delay-400 {
+    animation-delay: 400ms;
+  }
+}
+
+/* Subtle texture overlay for premium feel */
+.texture-overlay {
+  position: relative;
+}
+
+.texture-overlay::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.015;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF3E0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4a574;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b8956a;
+}

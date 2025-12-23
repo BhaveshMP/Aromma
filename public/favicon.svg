@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="spiceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#b91c1c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Stylized 'A' for Aromma -->
+  <circle cx="50" cy="50" r="45" fill="url(#spiceGradient)"/>
+  <text x="50" y="68" font-family="Georgia, serif" font-size="50" font-weight="600" fill="#FAF3E0" text-anchor="middle">A</text>
+  <!-- Small decorative elements like spice dots -->
+  <circle cx="25" cy="30" r="3" fill="#FAF3E0" opacity="0.6"/>
+  <circle cx="75" cy="30" r="2" fill="#FAF3E0" opacity="0.4"/>
+  <circle cx="30" cy="75" r="2" fill="#FAF3E0" opacity="0.5"/>
+  <circle cx="70" cy="72" r="2.5" fill="#FAF3E0" opacity="0.5"/>
+</svg>
